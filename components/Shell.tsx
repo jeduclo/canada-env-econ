@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import { LEARN, REFERENCE, SOCIAL } from "@/lib/nav";
 import ThemeToggle from "./ThemeToggle";
+import BrandMark from "./BrandMark";
 
 export default function Shell({ children, vintage }: { children: ReactNode; vintage: string }) {
   const path = usePathname();
@@ -26,14 +27,14 @@ export default function Shell({ children, vintage }: { children: ReactNode; vint
     <div className="shell" data-nav-open={open}>
       <a className="skip-link" href="#content">Skip to content</a>
       <header className="topbar">
-        <Link href="/" className="brand-name" style={{ textDecoration: "none" }}>Northern Ledger</Link>
+        <Link href="/" className="brand-name" style={{ textDecoration: "none", display: "inline-flex", alignItems: "center", gap: 8 }}><BrandMark size={22} />EnviroSocial Canada</Link>
         <button className="menu-btn" type="button" aria-expanded={open} aria-controls="site-nav" onClick={() => setOpen((o) => !o)}>
           {open ? "Close" : "Menu"}
         </button>
       </header>
       <nav className="rail" id="site-nav" aria-label="Modules" onClick={(e) => { if (e.target === e.currentTarget) setOpen(false); }}>
         <Link href="/" className="brand">
-          <span className="brand-name">Northern Ledger</span>
+          <span className="brand-name brand-row"><BrandMark size={28} />EnviroSocial Canada</span>
           <span className="brand-sub">Canada’s environment, economy and society, in data</span>
         </Link>
         <ul className="nav">

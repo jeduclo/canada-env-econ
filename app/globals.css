@@ -363,3 +363,8 @@ table.data th.left { text-align: left; }
 /* section label on the home page module list */
 .modules-group { margin-top: var(--space-7); }
 .modules-group:first-of-type { margin-top: 0; }
+
+/* EnviroSocial Canada: bold group labels and brand mark */
+.nav-group { font-weight: 700; color: var(--ink); }
+#modules-h, #social-h, #ref-h { font-weight: 700; }
+.brand-row { display: flex; align-items: center; gap: 10px; }

@@ -1,4 +1,4 @@
-# Northern Ledger - Canada’s environment, economy and society, in data
+# EnviroSocial Canada - Canada’s environment, economy and society, in data
 
 A teaching dashboard on Canada, built with **Next.js + Recharts** and deployed on **Vercel**. Fifteen modules in two sections each ask one question, answer it with official open data, explain the concepts, and finish with exercises (hints and model answers included).
 
