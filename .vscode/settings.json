@@ -1,0 +1,7 @@
+{
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "editor.formatOnSave": true,
+  "files.eol": "\n",
+  "python.defaultInterpreterPath": "data-pipeline/.venv/Scripts/python.exe",
+  "search.exclude": { "data-pipeline/raw": true, ".next": true }
+}

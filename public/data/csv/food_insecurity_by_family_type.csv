@@ -1,0 +1,41 @@
+year,family_type,pct_persons
+2020,All persons,15.8
+2021,All persons,18.5
+2022,All persons,23.1
+2023,All persons,25.7
+2024,All persons,24.0
+2020,Senior families,7.8
+2021,Senior families,8.4
+2022,Senior families,11.0
+2023,Senior families,12.9
+2024,Senior families,9.9
+2020,Couples without children,10.8
+2021,Couples without children,11.9
+2022,Couples without children,17.8
+2023,Couples without children,21.1
+2024,Couples without children,17.7
+2020,Two-parent families with children,16.6
+2021,Two-parent families with children,21.0
+2022,Two-parent families with children,25.0
+2023,Two-parent families with children,28.8
+2024,Two-parent families with children,27.3
+2020,"One-parent families, parent a woman+",37.0
+2021,"One-parent families, parent a woman+",42.8
+2022,"One-parent families, parent a woman+",46.1
+2023,"One-parent families, parent a woman+",52.7
+2024,"One-parent families, parent a woman+",47.4
+2020,"One-parent families, parent a man+",21.4
+2021,"One-parent families, parent a man+",25.2
+2022,"One-parent families, parent a man+",35.2
+2023,"One-parent families, parent a man+",31.8
+2024,"One-parent families, parent a man+",32.8
+2020,Unattached seniors,11.2
+2021,Unattached seniors,12.3
+2022,Unattached seniors,13.5
+2023,Unattached seniors,14.3
+2024,Unattached seniors,13.0
+2020,Unattached non-seniors,22.5
+2021,Unattached non-seniors,23.9
+2022,Unattached non-seniors,30.4
+2023,Unattached non-seniors,31.8
+2024,Unattached non-seniors,30.4

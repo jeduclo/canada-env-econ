@@ -1,0 +1,279 @@
+year,source,twh
+1990,Hydro,295.7
+1990,Nuclear,72.5
+1990,Wind,0.0
+1990,Solar,0.0
+1990,Natural gas,9.7
+1990,Coal,82.2
+1990,Oil,16.5
+1991,Hydro,307.3
+1991,Nuclear,84.3
+1991,Wind,0.0
+1991,Solar,0.0
+1991,Natural gas,8.6
+1991,Coal,88.5
+1991,Oil,14.1
+1992,Hydro,315.2
+1992,Nuclear,80.0
+1992,Wind,0.1
+1992,Solar,0.0
+1992,Natural gas,13.1
+1992,Coal,90.0
+1992,Oil,15.6
+1993,Hydro,322.2
+1993,Nuclear,93.3
+1993,Wind,0.1
+1993,Solar,0.0
+1993,Natural gas,15.3
+1993,Coal,82.4
+1993,Oil,12.0
+1994,Hydro,327.9
+1994,Nuclear,107.1
+1994,Wind,0.1
+1994,Solar,0.0
+1994,Natural gas,15.4
+1994,Coal,86.7
+1994,Oil,10.1
+1995,Hydro,334.1
+1995,Nuclear,97.2
+1995,Wind,0.1
+1995,Solar,0.0
+1995,Natural gas,20.0
+1995,Coal,91.6
+1995,Oil,6.3
+1996,Hydro,354.6
+1996,Nuclear,92.1
+1996,Wind,0.1
+1996,Solar,0.0
+1996,Natural gas,18.6
+1996,Coal,89.6
+1996,Oil,7.4
+1997,Hydro,348.7
+1997,Nuclear,82.0
+1997,Wind,0.1
+1997,Solar,0.0
+1997,Natural gas,22.8
+1997,Coal,96.9
+1997,Oil,12.0
+1998,Hydro,330.9
+1998,Nuclear,71.0
+1998,Wind,0.1
+1998,Solar,0.0
+1998,Natural gas,26.4
+1998,Coal,106.0
+1998,Oil,16.9
+1999,Hydro,345.0
+1999,Nuclear,73.0
+1999,Wind,0.2
+1999,Solar,0.0
+1999,Natural gas,27.9
+1999,Coal,106.2
+1999,Oil,14.8
+2000,Hydro,356.8
+2000,Nuclear,72.3
+2000,Wind,0.3
+2000,Solar,0.0
+2000,Bioenergy,8.9
+2000,Natural gas,35.8
+2000,Coal,116.2
+2000,Oil,13.5
+2001,Hydro,331.5
+2001,Nuclear,76.2
+2001,Wind,0.3
+2001,Solar,0.0
+2001,Bioenergy,9.7
+2001,Natural gas,42.3
+2001,Coal,111.7
+2001,Oil,16.1
+2002,Hydro,349.3
+2002,Nuclear,75.0
+2002,Wind,0.4
+2002,Solar,0.0
+2002,Bioenergy,10.1
+2002,Natural gas,38.8
+2002,Coal,110.7
+2002,Oil,15.5
+2003,Hydro,336.1
+2003,Nuclear,74.4
+2003,Wind,0.7
+2003,Solar,0.0
+2003,Bioenergy,9.4
+2003,Natural gas,38.7
+2003,Coal,109.6
+2003,Oil,19.3
+2004,Hydro,338.4
+2004,Nuclear,89.8
+2004,Wind,0.9
+2004,Solar,0.0
+2004,Bioenergy,9.8
+2004,Natural gas,40.4
+2004,Coal,99.9
+2004,Oil,19.2
+2005,Hydro,362.0
+2005,Nuclear,91.4
+2005,Wind,1.6
+2005,Solar,0.0
+2005,Bioenergy,9.2
+2005,Natural gas,36.9
+2005,Coal,102.9
+2005,Oil,16.6
+2006,Hydro,352.9
+2006,Nuclear,97.3
+2006,Wind,2.5
+2006,Solar,0.0
+2006,Bioenergy,8.9
+2006,Natural gas,40.4
+2006,Coal,95.9
+2006,Oil,10.5
+2007,Hydro,367.6
+2007,Nuclear,92.8
+2007,Wind,3.0
+2007,Solar,0.0
+2007,Bioenergy,9.0
+2007,Natural gas,43.0
+2007,Coal,106.5
+2007,Oil,12.2
+2008,Hydro,377.5
+2008,Nuclear,95.3
+2008,Wind,3.8
+2008,Solar,0.0
+2008,Bioenergy,8.0
+2008,Natural gas,39.6
+2008,Coal,100.8
+2008,Oil,10.0
+2009,Hydro,368.7
+2009,Nuclear,89.5
+2009,Wind,6.6
+2009,Solar,0.1
+2009,Bioenergy,8.9
+2009,Natural gas,45.3
+2009,Coal,84.7
+2009,Oil,10.0
+2010,Hydro,351.4
+2010,Nuclear,90.0
+2010,Wind,8.7
+2010,Solar,0.3
+2010,Bioenergy,10.3
+2010,Natural gas,52.8
+2010,Coal,86.5
+2010,Oil,7.1
+2011,Hydro,375.7
+2011,Nuclear,92.9
+2011,Wind,10.2
+2011,Solar,0.6
+2011,Bioenergy,10.2
+2011,Natural gas,62.5
+2011,Coal,79.9
+2011,Oil,6.2
+2012,Hydro,380.3
+2012,Nuclear,94.2
+2012,Wind,11.3
+2012,Solar,0.9
+2012,Bioenergy,10.9
+2012,Natural gas,63.2
+2012,Coal,69.3
+2012,Oil,6.4
+2013,Hydro,391.8
+2013,Nuclear,102.7
+2013,Wind,11.2
+2013,Solar,1.5
+2013,Bioenergy,11.0
+2013,Natural gas,60.3
+2013,Coal,70.5
+2013,Oil,6.7
+2014,Hydro,382.5
+2014,Nuclear,106.5
+2014,Wind,12.8
+2014,Solar,2.1
+2014,Bioenergy,9.8
+2014,Natural gas,65.0
+2014,Coal,69.4
+2014,Oil,4.8
+2015,Hydro,382.2
+2015,Nuclear,101.1
+2015,Wind,27.0
+2015,Solar,2.9
+2015,Bioenergy,10.0
+2015,Natural gas,68.0
+2015,Coal,65.0
+2015,Oil,5.0
+2016,Hydro,385.4
+2016,Nuclear,100.7
+2016,Wind,30.9
+2016,Solar,3.0
+2016,Bioenergy,11.4
+2016,Natural gas,65.8
+2016,Coal,65.0
+2016,Oil,4.8
+2017,Hydro,394.6
+2017,Nuclear,100.6
+2017,Wind,31.5
+2017,Solar,3.3
+2017,Bioenergy,11.2
+2017,Natural gas,61.5
+2017,Coal,62.8
+2017,Oil,3.9
+2018,Hydro,385.9
+2018,Nuclear,100.0
+2018,Wind,33.5
+2018,Solar,3.5
+2018,Bioenergy,10.5
+2018,Natural gas,70.7
+2018,Coal,53.0
+2018,Oil,4.0
+2019,Hydro,381.8
+2019,Nuclear,100.5
+2019,Wind,32.9
+2019,Solar,3.8
+2019,Bioenergy,10.3
+2019,Natural gas,72.9
+2019,Coal,50.1
+2019,Oil,3.4
+2020,Hydro,386.6
+2020,Nuclear,97.5
+2020,Wind,35.8
+2020,Solar,4.1
+2020,Bioenergy,10.4
+2020,Natural gas,75.6
+2020,Coal,39.0
+2020,Oil,7.0
+2021,Hydro,382.4
+2021,Nuclear,92.0
+2021,Wind,37.3
+2021,Solar,5.1
+2021,Bioenergy,10.6
+2021,Natural gas,83.6
+2021,Coal,34.8
+2021,Oil,6.6
+2022,Hydro,397.7
+2022,Nuclear,86.6
+2022,Wind,39.5
+2022,Solar,5.7
+2022,Bioenergy,9.5
+2022,Natural gas,90.4
+2022,Coal,26.5
+2022,Oil,8.1
+2023,Hydro,360.7
+2023,Nuclear,88.4
+2023,Wind,40.5
+2023,Solar,8.4
+2023,Bioenergy,9.8
+2023,Natural gas,102.9
+2023,Coal,23.7
+2023,Oil,6.9
+2024,Hydro,343.2
+2024,Nuclear,85.5
+2024,Wind,46.8
+2024,Solar,9.4
+2024,Bioenergy,9.8
+2024,Natural gas,109.6
+2024,Coal,25.1
+2024,Oil,7.3
+2025,Hydro,344.7
+2025,Nuclear,85.3
+2025,Wind,51.5
+2025,Solar,10.2
+2025,Bioenergy,10.5
+2025,Natural gas,115.9
+2025,Coal,26.7
+2025,Oil,7.6

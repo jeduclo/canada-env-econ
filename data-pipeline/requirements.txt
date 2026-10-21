@@ -1,0 +1,5 @@
+# The pipeline uses only the Python standard library (3.10+).
+# These are optional, for the companion notebooks and your own analysis:
+pandas>=2.2
+statsmodels>=0.14
+geopandas>=1.0

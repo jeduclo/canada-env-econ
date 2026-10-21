@@ -1,0 +1,205 @@
+{
+  "_readme": "Hand-verified social indicators transcribed from official releases and reports in October 2026. Each block lists its source. Statistics Canada labels Canadian Income Survey food insecurity by reference year (survey conducted the following spring); PROOF and some advocacy groups label the same figures one year later.",
+
+  "food_insecurity_family": {
+    "title": "Persons in food-insecure households by family type",
+    "unit": "% of persons",
+    "source": "Statistics Canada, The Daily — Canadian Income Survey, 2024 (April 29, 2026), Table 4 (from table 13-10-0834-01)",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260429/t004a-eng.htm",
+    "notes": ["Includes marginal, moderate and severe food insecurity.", "Reference years 2020–2024; the 2024 figures come from interviews in January–July 2025 about the previous 12 months."],
+    "years": [2020, 2021, 2022, 2023, 2024],
+    "rows": {
+      "All persons": {"pct": [15.8, 18.5, 23.1, 25.7, 24.0], "thousands": [5900, 6962, 8838, 10122, 9756]},
+      "Senior families": {"pct": [7.8, 8.4, 11.0, 12.9, 9.9]},
+      "Couples without children": {"pct": [10.8, 11.9, 17.8, 21.1, 17.7]},
+      "Two-parent families with children": {"pct": [16.6, 21.0, 25.0, 28.8, 27.3]},
+      "One-parent families, parent a woman+": {"pct": [37.0, 42.8, 46.1, 52.7, 47.4]},
+      "One-parent families, parent a man+": {"pct": [21.4, 25.2, 35.2, 31.8, 32.8]},
+      "Unattached seniors": {"pct": [11.2, 12.3, 13.5, 14.3, 13.0]},
+      "Unattached non-seniors": {"pct": [22.5, 23.9, 30.4, 31.8, 30.4]}
+    }
+  },
+
+  "food_insecurity_severity_2024": {
+    "source": "Statistics Canada, The Daily — Canadian Income Survey, 2024",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260429/dq260429a-eng.htm",
+    "unit": "% of persons",
+    "values": {"Marginal": 5.6, "Moderate": 11.9, "Severe": 6.5},
+    "groups": {"Racialized": 30.4, "Not racialized": 21.0, "Indigenous (15+)": 34.7, "Non-Indigenous (15+)": 22.4},
+    "children_pct": 30.8,
+    "children_count": 2400000
+  },
+
+  "food_insecurity_province": {
+    "title": "Persons in food-insecure households by province and territory",
+    "unit": "% of persons",
+    "source": "Statistics Canada, Canadian Income Survey 2024 (table 13-10-0835-01); provincial values as compiled by the Right to Food coalition and PROOF (University of Toronto)",
+    "url": "https://righttofood.ca/highlights-from-the-2024-canadian-income-survey/",
+    "url2": "https://proof.utoronto.ca/?p=8132",
+    "notes": ["Northwest Territories estimate flagged for caution by PROOF.", "Labelled by Statistics Canada reference year; PROOF labels the 2024 values as 2025."],
+    "years": [2023, 2024],
+    "rows": {"NL": [30.6, 25.5], "PE": [24.4, 23.3], "NS": [29.8, 26.2], "NB": [29.6, 28.2], "QC": [19.9, 18.0], "ON": [26.5, 25.4], "MB": [25.3, 27.9], "SK": [30.5, 26.7], "AB": [31.3, 28.4], "BC": [24.5, 23.2], "YT": [18.5, 15.5], "NT": [34.3, 16.4], "NU": [61.2, 56.4]},
+    "children_2024": {"NU": 67.6, "NB": 38.1, "SK": 36.2}
+  },
+
+  "poverty_age": {
+    "title": "Persons living below the official poverty line (Market Basket Measure, 2023 base)",
+    "unit": "% of persons",
+    "source": "Statistics Canada, The Daily — Canadian Income Survey, 2024, Table 3 (from table 11-10-0135-01)",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260429/t003a-eng.htm",
+    "years": [2020, 2021, 2022, 2023, 2024],
+    "rows": {
+      "All persons": {"pct": [7.0, 8.1, 10.6, 11.1, 11.0], "thousands": [2604, 3048, 4074, 4390, 4478]},
+      "Children under 18": {"pct": [5.2, 7.0, 10.7, 12.1, 11.5]},
+      "Children in one-parent families (parent a woman+)": {"pct": [17.3, 19.8, 29.3, 30.7, 29.7]},
+      "Adults 18–64": {"pct": [8.5, 9.0, 11.8, 12.4, 12.6]},
+      "Adults 18–64 not in a family": {"pct": [28.2, 27.0, 32.1, 32.3, 33.2]},
+      "Seniors 65+": {"pct": [3.7, 6.4, 6.7, 5.9, 5.4]},
+      "Seniors not in a family": {"pct": [8.7, 14.9, 14.4, 12.5, 11.1]}
+    }
+  },
+
+  "poverty_province": {
+    "title": "Poverty rate (Market Basket Measure) by province and territory",
+    "unit": "% of persons",
+    "source": "Statistics Canada, Canadian Income Survey 2024 (table 11-10-0135-01); The Daily April 29, 2026; provincial values as compiled by the Right to Food coalition",
+    "url": "https://righttofood.ca/highlights-from-the-2024-canadian-income-survey/",
+    "notes": ["2023 values for PEI and Yukon were not published in the release text."],
+    "years": [2023, 2024],
+    "rows": {"NL": [11.3, 10.4], "PE": [null, 10.0], "NS": [12.3, 10.9], "NB": [11.0, 9.9], "QC": [7.7, 7.0], "ON": [12.5, 12.5], "MB": [11.9, 12.3], "SK": [12.6, 11.6], "AB": [10.2, 11.0], "BC": [12.8, 13.0], "YT": [null, 11.8], "NT": [16.5, 10.0], "NU": [30.3, 31.7]}
+  },
+
+  "income_family": {
+    "title": "Median market income, government transfers and after-tax income by family type, 2024",
+    "unit": "2024 constant dollars",
+    "source": "Statistics Canada, The Daily — Canadian Income Survey, 2024, Table 1 (from table 11-10-0190-01)",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260429/t001a-eng.htm",
+    "notes": ["Medians of each income concept are computed separately, so market income plus transfers minus taxes does not equal after-tax income exactly."],
+    "rows": [
+      ["All families and unattached individuals", 69800, 10300, 75500],
+      ["Two-parent families with children", 141000, 11300, 133900],
+      ["Couples without children", 119500, 1500, 106200],
+      ["Senior families", 54800, 37700, 83200],
+      ["One-parent families", 54100, 15500, 68700],
+      ["Unattached non-seniors", 43900, 1200, 42700],
+      ["Unattached seniors", 18500, 23500, 38600]
+    ],
+    "columns": ["Family type", "Market income", "Government transfers", "After-tax income"]
+  },
+
+  "median_income_province": {
+    "title": "Median after-tax income of families and unattached individuals",
+    "unit": "2024 constant dollars",
+    "source": "Statistics Canada, The Daily — Canadian Income Survey, 2024, Table 2 (from table 11-10-0190-01)",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260429/t002a-eng.htm",
+    "years": [2020, 2021, 2022, 2023, 2024],
+    "rows": {"CA": [77400, 76800, 73900, 75100, 75500], "NL": [67300, 68900, 64500, 65500, 68000], "PE": [69200, 70200, 65800, 65700, 65900], "NS": [66300, 66700, 61100, 62700, 64200], "NB": [66400, 68100, 63300, 64700, 65100], "QC": [69500, 69400, 68200, 68300, 68800], "ON": [81700, 82000, 78100, 79400, 79500], "MB": [73300, 73000, 70600, 71800, 72000], "SK": [78300, 76200, 75900, 74800, 75500], "AB": [88100, 84400, 84100, 86300, 85300], "BC": [77800, 77000, 74100, 74700, 75800], "YT": [90900, 87100, 89000, 83300, 89300], "NT": [112100, 109900, 107000, 104900, 116100], "NU": [124600, 116200, 111800, 109600, 109600]}
+  },
+
+  "gini": {
+    "title": "Gini coefficient of adjusted after-tax income, Canada",
+    "unit": "index (0 = perfect equality, 1 = one person has everything)",
+    "source": "Statistics Canada table 11-10-0134-01, via the Canadian Indicator Framework for the SDGs (indicator 10.1.1)",
+    "url": "https://sdgcif-data-canada-oddcic-donnee.github.io/10-1-1/",
+    "notes": ["Canada excluding the territories."],
+    "years": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024],
+    "values": [0.314, 0.306, 0.309, 0.304, 0.299, 0.281, 0.289, 0.302, 0.301, 0.305]
+  },
+
+  "core_housing_need": {
+    "title": "Households in core housing need",
+    "unit": "% of households",
+    "source": "CMHC — 2022 Canadian Housing Survey (published September 10, 2024)",
+    "url": "https://www.cmhc-schl.gc.ca/observer/2024/2022-canadian-housing-survey",
+    "notes": ["Provinces only; the survey excludes the territories.", "Core housing need: housing that is unaffordable (shelter costs 30% or more of before-tax income), inadequate (needs major repairs) or unsuitable (too few bedrooms), where the household cannot afford acceptable local housing."],
+    "canada": {"2018": 11.3, "2021": 9.8, "2022": 11.6},
+    "province": {"NL": [8.9, 9.4], "PE": [8.9, 6.5], "NS": [11.0, 12.9], "NB": [7.3, 9.2], "QC": [7.2, 5.5], "ON": [13.4, 14.5], "MB": [10.9, 12.0], "SK": [11.7, 9.5], "AB": [10.2, 11.3], "BC": [14.8, 16.0]},
+    "province_years": [2018, 2022],
+    "tenure": {"Renters": [22.5, 22.1], "Renters in social and affordable housing": [31.9, 30.8], "Renters in market housing": [21.0, 20.9], "Owners": [6.1, 6.1], "Indigenous households": [16.2, 17.9], "Non-Indigenous households": [11.1, 11.3]},
+    "cities_2022": {"Toronto": 17.4, "Vancouver": 17.3, "Hamilton": 13.5, "Halifax": 13.1, "Winnipeg": 12.4, "Kitchener": 12.4, "Edmonton": 12.1, "Ottawa": 11.7, "Calgary": 10.0, "Montréal": 6.7, "Québec City": 4.1}
+  },
+
+  "rental_market": {
+    "title": "Purpose-built rental market, Canada",
+    "source": "CMHC Rental Market Survey, October 2025, as reported by The Canadian Press (December 11, 2025)",
+    "url": "https://advisor.ca/economy/economic-indicators/rent-growth-slowed-in-2025-as-national-vacancy-rate-continued-to-rise-cmhc/",
+    "vacancy_pct": {"2023": 1.5, "2024": 2.2, "2025": 3.1},
+    "two_bed_rent_2025": 1550,
+    "two_bed_growth_pct": {"2024": 5.4, "2025": 5.1},
+    "condo_two_bed_rent_2025": 2305,
+    "condo_vacancy_2025": 1.3
+  },
+
+  "shelter_use": {
+    "title": "Emergency shelter use in Canada",
+    "source": "Housing, Infrastructure and Communities Canada — Shelter use in Canada: National Shelter Study, 2024 data",
+    "url": "https://housing-infrastructure.canada.ca/homelessness-sans-abri/reports-rapports/data-shelter-2024-donnees-refuge-eng.html",
+    "notes": ["Covers about half of emergency shelters (about 70% of beds), scaled to a national estimate.", "Excludes domestic violence shelters, immigrant and refugee shelters and transitional housing.", "2020–2021 reflect pandemic capacity limits.", "No provincial breakdown is published."],
+    "years": [2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024],
+    "users": [156030,150663,146884,151621,146726,141854,137415,141405,134262,136866,132511,129127,129017,122914,118759,88342,93529,105655,118329,119574],
+    "occupancy_pct": [82.7,82.0,79.1,85.7,94.6,83.2,86.3,91.9,91.2,92.4,91.2,91.0,91.7,95.2,92.3,93.7,85.7,88.6,80.4,88.4],
+    "beds": [15774,15588,15460,15294,15247,14905,14879,14947,14934,14995,15404,15413,15453,15620,15599,12396,15364,18336,20676,21861],
+    "chronic_years": [2017,2018,2019,2020,2021,2022,2023,2024],
+    "chronic_pct": [22.4,22.2,25.2,31.7,30.6,29.8,27.6,30.2],
+    "chronic_count": [28900,27289,29927,28004,28631,31476,32660,36058],
+    "profile_2024": {"Men": 64.7, "Women": 31.9, "Gender diverse": 3.3, "Indigenous": 32.5, "Youth 13–24": 12.6, "Adults 25–49": 59.5, "Older adults 50–64": 18.6, "Seniors 65+": 4.9, "Accompanied children 0–16": 4.4},
+    "nightly_2024": 19322,
+    "nightly_2023": 16627,
+    "indigenous_population_share": 5.0
+  },
+
+  "pit_2024": {
+    "title": "Everyone Counts 2024 — coordinated point-in-time counts",
+    "source": "Housing, Infrastructure and Communities Canada — Everyone Counts 2024 Highlights Report, Part 1",
+    "url": "https://housing-infrastructure.canada.ca/homelessness-sans-abri/reports-rapports/pit-counts-dp-2024-highlights-p1-eng.html",
+    "notes": ["74 communities; 72 counted in fall 2024, Metro Vancouver and Victoria in March 2025.", "A one-night count misses most hidden homelessness (people staying temporarily with others).", "Change figures compare the 56 communities that also counted in 2020–2022."],
+    "communities": 74,
+    "total": 59824,
+    "by_location": {"Emergency shelters": 35864, "Unsheltered": 17088, "Transitional housing": 6872},
+    "encampments": 4982,
+    "change_pct_vs_2020_22": {"Total": 79, "Unsheltered": 107, "Sheltered": 71, "Transitional housing": 62}
+  },
+
+  "shelter_capacity_2024": {
+    "title": "Shelter capacity by province and territory, December 31, 2024",
+    "unit": "beds",
+    "source": "Housing, Infrastructure and Communities Canada — Shelter Capacity Report 2024 (from the National Service Provider List)",
+    "url": "https://housing-infrastructure.canada.ca/homelessness-sans-abri/reports-rapports/shelter-cap-hebergement-2024-eng.html",
+    "notes": ["Transitional housing figures for Yukon and the Northwest Territories differ between the report's annexes; Annex A values are used."],
+    "rows": {
+      "NL": {"emergency_shelters": 17, "emergency_beds": 224, "transitional_beds": 43, "dv_beds": 179},
+      "PE": {"emergency_shelters": 6, "emergency_beds": 88, "transitional_beds": 51, "dv_beds": 45},
+      "NS": {"emergency_shelters": 15, "emergency_beds": 568, "transitional_beds": 197, "dv_beds": 232},
+      "NB": {"emergency_shelters": 14, "emergency_beds": 466, "transitional_beds": 97, "dv_beds": 268},
+      "QC": {"emergency_shelters": 116, "emergency_beds": 2420, "transitional_beds": 3176, "dv_beds": 1841},
+      "ON": {"emergency_shelters": 189, "emergency_beds": 8999, "transitional_beds": 3581, "dv_beds": 3167},
+      "MB": {"emergency_shelters": 14, "emergency_beds": 555, "transitional_beds": 700, "dv_beds": 404},
+      "SK": {"emergency_shelters": 18, "emergency_beds": 517, "transitional_beds": 430, "dv_beds": 548},
+      "AB": {"emergency_shelters": 40, "emergency_beds": 3673, "transitional_beds": 1259, "dv_beds": 1336},
+      "BC": {"emergency_shelters": 146, "emergency_beds": 4689, "transitional_beds": 1622, "dv_beds": 2194},
+      "YT": {"emergency_shelters": 3, "emergency_beds": 41, "transitional_beds": 81, "dv_beds": 98},
+      "NT": {"emergency_shelters": 3, "emergency_beds": 51, "transitional_beds": 36, "dv_beds": 62},
+      "NU": {"emergency_shelters": 6, "emergency_beds": 88, "transitional_beds": 30, "dv_beds": 57}
+    },
+    "totals": {"emergency_shelters": 587, "emergency_beds": 22379, "transitional_beds": 11303, "dv_beds": 10431}
+  },
+
+  "hungercount": {
+    "title": "Food bank visits in March (HungerCount)",
+    "unit": "visits in the month of March",
+    "source": "Food Banks Canada — HungerCount 2025, 2024 and 2023 reports and releases",
+    "url": "https://content.foodbankscanada.ca/wordpress/2025/10/FBC_HungerCount_EN_2025.pdf",
+    "url2": "https://www.newswire.ca/news-releases/need-for-food-banks-in-canada-spiralling-out-of-control-soars-past-two-million-visits-a-month-893322848.html",
+    "notes": ["2019 and 2022 are derived from published percentage changes (2025 was +99.4% vs 2019; 2023 was +32% vs 2022) and rounded.", "HungerCount 2026 is expected in late October 2026; add it to this file when published."],
+    "series": [[2019, 1086000, true], [2022, 1467000, true], [2023, 1935911, false], [2024, 2059636, false], [2025, 2165766, false]],
+    "province_2025": {
+      "BC": [223340, -1.0, 79.1], "AB": [210541, 21.8, 134.4], "SK": [55310, 4.6, 48.6], "MB": [64975, 17.1, null],
+      "ON": [763756, 3.7, 124.9], "QC": [746411, 3.5, 116.2], "NB": [32343, 0.5, 45.3], "NS": [43421, 10.3, 69.4],
+      "PE": [5350, -1.6, 80.8], "NL": [15422, 8.3, 44.1], "TERR": [4897, 22.9, null]
+    },
+    "clients_2025": {"Children under 18": 33.0, "Seniors 65+": 8.3, "Employed (job is main income)": 19.4, "Living alone": 42.2, "Renting at market rates": 70.4, "Social housing": 12.6, "Unhoused or in temporary shelter": 6.3, "Racialized": 46.2, "Newcomers (10 years or fewer)": 34.0, "First Nations, Métis or Inuit": 8.8},
+    "income_2025": {"Social assistance": 28.7, "Disability support": 11.7, "Job income": 19.4, "No income": 15.3, "Pension": 9.2, "Other": 8.0},
+    "children_visits_2025": 711770,
+    "food_banks_reporting": 2725
+  }
+}
