@@ -368,3 +368,4 @@ table.data th.left { text-align: left; }
 .nav-group { font-weight: 700; color: var(--ink); }
 #modules-h, #social-h, #ref-h { font-weight: 700; }
 .brand-row { display: flex; align-items: center; gap: 10px; }
+.brand-credit { display: block; margin-top: 8px; font-size: var(--step--1); color: var(--ink-2); font-style: italic; }

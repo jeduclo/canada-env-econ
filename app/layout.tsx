@@ -7,6 +7,7 @@ import Shell from "@/components/Shell";
 import catalogue from "@/public/data/catalogue.json";
 
 export const metadata: Metadata = {
+  authors: [{ name: "Jean Alegue, PhD" }],
   title: { default: "EnviroSocial Canada — Canada’s environment, economy and society in data", template: "%s · EnviroSocial Canada" },
   description:
     "A teaching dashboard on Canada built on official open data: greenhouse gases, carbon pricing, electricity, air quality and climate, plus food insecurity, poverty, inequality, housing, homelessness and food banks.",

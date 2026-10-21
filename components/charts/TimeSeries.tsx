@@ -54,7 +54,7 @@ export default function TimeSeries({
     const out: number[] = [lo];
     for (let y = Math.ceil((lo + 1) / step) * step; y < hi - 1; y += step) out.push(y);
     out.push(hi);
-    return out;
+    return [...new Set(out)];
   }, [data, xTicks]);
   const isShare = kind === "share";
   const fmtV = (v: number) => (isShare ? `${fmt(v * 100, 0)}%` : `${fmt(v, digits)}${unit ? ` ${unit}` : ""}`);

@@ -12,3 +12,6 @@ __pycache__/
 # Large raw downloads — recreate with: python data-pipeline/fetch_owid.py
 data-pipeline/raw/*.csv
 data-pipeline/raw/*.geojson
+
+.vercel
+.env*

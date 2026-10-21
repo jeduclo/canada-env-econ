@@ -36,6 +36,7 @@ export default function Shell({ children, vintage }: { children: ReactNode; vint
         <Link href="/" className="brand">
           <span className="brand-name brand-row"><BrandMark size={28} />EnviroSocial Canada</span>
           <span className="brand-sub">Canada’s environment, economy and society, in data</span>
+          <span className="brand-credit">Created by Jean Alegue, PhD</span>
         </Link>
         <ul className="nav">
           {link("/", "Overview")}
